@@ -20,3 +20,7 @@
 
 **Help**
 - [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+
+**Contributing**
+- [Contributing](Contributing)
+- [Adding a Language Adapter](Adding-a-Language-Adapter)
