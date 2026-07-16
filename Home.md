@@ -6,7 +6,7 @@ The core principle is **truth semantics**: every recovered fact carries a confid
 
 Everything runs **local-first**. No byte leaves your device unless you explicitly opt an analysis tier into a cloud provider in Settings, and even then every call requires a per-payload approval.
 
-> This guide describes Cartograph **v0.2.x**. It doubles as the app's help content — each page below maps to one surface or concept.
+> This guide describes Cartograph **v0.3.x**. It doubles as the app's help content — each page below maps to one surface or concept.
 
 ## Start here
 

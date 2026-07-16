@@ -22,5 +22,5 @@ Each row shows the job's id and kind, a status chip, its current **stage** while
 ## Tips
 
 - During recovery, **"Run in background"** on the Recover screen drops you here with the UI fully usable.
-- **"Enqueue test job"** creates a no-op job — useful for verifying the core connection and watching the job lifecycle.
-- Clearing the graph keeps job history (the confirmation says so explicitly), so this surface doubles as your ingest audit trail.
+- **"Clear finished"** removes done, failed, and cancelled jobs after an inline confirmation — queued, running, and resumable work is always kept, so cleanup can never discard something you could resume.
+- Clearing the graph keeps job history (the confirmation says so explicitly), so this surface doubles as your ingest audit trail — prune it with Clear finished whenever it gets noisy.
