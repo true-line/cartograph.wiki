@@ -1,4 +1,4 @@
-<!-- Mirrored from docs/help/ — edit there and run scripts/check-help-mirror.mjs --sync -->
+<!-- Mirrored from docs/help/ by .github/workflows/help-wiki-sync.yml — edit docs/help/, not this page -->
 
 # Spec Workbench
 
